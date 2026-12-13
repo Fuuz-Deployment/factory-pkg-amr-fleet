@@ -11,14 +11,14 @@
       "alt": "Factory Sim AMR Fleet Package: the Fuuz package for the AMR fleet (VDA 5050 over MQTT) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the AMR fleet (VDA 5050 over MQTT) simulator, which is Part 1 (the Factory Sim AMR Fleet listing) and runs in Docker on your own computer. It adds 2 devices, 5 device subscriptions, 4 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the AMR fleet (VDA 5050 over MQTT) simulator, which is Part 1 (the Factory Sim AMR Fleet listing) and runs in Docker on your own computer. It adds 2 devices, 5 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: ten autonomous mobile robots (VDA 5050 over MQTT) and their fleet manager's REST API. Use it for intralogistics: robot state, missions and fleet KPIs.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "2 devices, 5 device subscriptions, 4 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "2 devices, 5 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim AMR Fleet@1.2.3.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim AMR Fleet@1.2.4.fuuz) into the same tenant.",
         "image": ""
       },
       {
